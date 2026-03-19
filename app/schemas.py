@@ -17,7 +17,7 @@ class QuestionResponse(BaseModel):
     question: str
     answer: str
     category: str
-
+    
 class TriageRequest(BaseModel):
     symptoms: List[str] = Field(..., min_length=1)
 
